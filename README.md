@@ -135,3 +135,21 @@ python src/run_eval.py --controller both \
   --n_episodes 20 \
   --output_jsonl results/baseline_v3.jsonl \
   --save_plot
+  What's next (v0.2)
+Smith predictor / Kalman filter — estimate current state from delayed
+observations. Hypothesis: shifts cliff d* rightward (from ~70 ms to ~120+ ms)
+because it changes the feedback structure, not just the gain.
+
+kdt sweep — fixed kpt=100, kd_theta ∈ {10, 20, 30, 40, 50}. Confirm that
+increasing damping monotonically shrinks the cliff (mechanism proof).
+
+Backlash fault — second fault axis (state machine with dead zone + hysteresis).
+
+sEMG — next project: biosignal → controller (left half of the pipeline).
+
+License
+MIT
+
+text
+
+
