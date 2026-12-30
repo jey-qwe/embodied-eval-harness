@@ -1,0 +1,2 @@
+{"controller": "stiff", "delay_ms": 0.0, "episode": 0, "seed": 42, "survived": false, "survival_time": 226, "final_theta": 0.5003722975776094, "final_x": -0.9151139376217738}
+{"controller": "stiff", "delay_ms": 100.0, "episode": 0, "seed": 42, "survived": false, "survival_time": 65, "final_theta": -0.5226772730782668, "final_x": -0.29371290184904664}
